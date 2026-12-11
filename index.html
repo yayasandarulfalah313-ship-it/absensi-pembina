@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Absensi Pembina</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📋 Sistem Absensi Pembina</h1>
+      <p id="tanggal">Memuat tanggal...</p>
+    </header>
+
+    <!-- Login Pembina -->
+    <section id="login-section" class="card">
+      <h2>Masuk sebagai Pembina</h2>
+      <form id="login-form">
+        <label for="nama">Nama Pembina</label>
+        <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required />
+
+        <label for="jabatan">Jabatan / Bidang</label>
+        <input type="text" id="jabatan" placeholder="Contoh: Pembina Pramuka" required />
+
+        <button type="submit" class="btn primary">Masuk</button>
+      </form>
+    </section>
+
+    <!-- Dashboard Absensi -->
+    <section id="dashboard-section" class="card hidden">
+      <div class="user-info">
+        <h2>Halo, <span id="user-nama"></span> 👋</h2>
+        <p id="user-jabatan"></p>
+        <button id="logout-btn" class="btn danger">Keluar</button>
+      </div>
+
+      <div class="action-buttons">
+        <button id="masuk-btn" class="btn success">✅ Absen Masuk</button>
+        <button id="pulang-btn" class="btn warning">🏠 Absen Pulang</button>
+      </div>
+
+      <div id="status-hari" class="status-box">
+        <p>Status hari ini akan muncul di sini.</p>
+      </div>
+
+      <h3>Riwayat Absensi</h3>
+      <div class="table-wrapper">
+        <table id="riwayat-table">
+          <thead>
+            <tr>
+              <th>Tanggal</th>
+              <th>Jam Masuk</th>
+              <th>Jam Pulang</th>
+              <th>Durasi</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="export-buttons">
+        <button id="export-csv" class="btn primary">📥 Export CSV</button>
+        <button id="clear-data" class="btn danger">🗑️ Hapus Semua Data</button>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 Absensi Pembina • Deploy via GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
